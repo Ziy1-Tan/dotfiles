@@ -29,10 +29,8 @@ alias cedc='claude --dangerously-skip-permissions --continue'
 alias cedr='claude --dangerously-skip-permissions --resume'
 alias cx='codex'
 alias che='chezmoi'
-alias cb='codebuddy'
+alias cby='codebuddy -y'
 
-alias cop='copypath'
-alias rep='copypath'
 
 codex() {
   if (( ${@[(Ie)--no-daemon]} )); then
