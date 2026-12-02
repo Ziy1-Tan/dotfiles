@@ -10,11 +10,12 @@ brew "dockutil" if OS.mac?
 brew "wl-clipboard" if OS.linux?
 
 if OS.mac? && ENV["DOTFILES_GUI"] == "1"
+  tap "boringbar/chest"
   cask "ghostty"
-  cask "raycast"
+  cask "tinycast"
   cask "rectangle"
   cask "alt-tab"
-  cask "hiddenbar"
+  cask "boringbar/chest/chest"
   cask "maccy"
   cask "snipaste"
   cask "itsycal"
