@@ -25,9 +25,10 @@ alias td="tmux detach"
 
 alias ce='claude'
 alias ced='claude --dangerously-skip-permissions'
-alias cedc='claude --dangerously-skip-permissions --continue'
 alias cedr='claude --dangerously-skip-permissions --resume'
 alias cx='codex'
+alias cxy='codex --yolo'
+alias cxyr='codex --yolo resume'
 alias che='chezmoi'
 alias cby='codebuddy -y'
 
